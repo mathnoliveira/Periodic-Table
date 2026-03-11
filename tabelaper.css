@@ -1,0 +1,141 @@
+*{padding: 0%;
+margin: 0;
+}
+.borda {
+
+    border-style: solid;
+    border-radius: 10px;
+    width: 60px;
+    height: 60px;
+    text-align: center;
+    font-size: 12px;
+
+}
+
+table {
+
+    width: 80%;
+    height: 10vh;
+    margin: auto;
+    margin-top: 150px;
+}
+
+#space {
+
+    height: 50px;
+}
+
+.verde {
+
+    background-color: #a2d34d;
+
+}
+
+.laranja {
+
+    background-color: #f0b124; 
+}
+
+.amarelo {
+
+    background-color: #e9d929;
+}
+
+.coralrosado {
+
+    background-color: #ea8d8f;
+}
+
+.verdeazulado {
+
+    background-color: #51b6ac;
+}
+
+.azulcinza {
+
+    background-color: #a3c7d2;
+}
+
+.azulclaro1 {
+
+    background-color: #73cbea;
+}
+
+.azulclaro2 {
+
+    background-color: #429fe1;
+
+}
+
+.azulclaro3 {
+
+    background-color: #92e3e8;
+}
+
+.roxinho {
+
+    background-color: #dbadd5;
+}
+
+body {
+
+    background-color: rgb(29, 29, 29);
+}
+
+.animação:hover {
+
+    transition: transform 0.3s ease;
+    cursor: pointer;
+    transform: scale(1.2);
+
+}
+
+.NaoMetais {
+
+    color: #a2d34d;
+}
+
+.GasesNobres {
+
+    color: #429fe1
+}
+
+.MetaisTrans {
+
+    color: #ea8d8f
+}
+
+.AlcalinosTer {
+
+    color: #e9d929
+}
+
+.Semimetais {
+
+    color: #51b6ac;
+}
+
+.Halogenios {
+
+    color: #73cbea;
+}
+
+.OutrosMetais {
+
+    color: #a3c7d2; 
+}
+
+.Lantanideos {
+
+    color: #92e3e8; 
+}
+
+.Actinidios {
+
+    color: #dbadd5; 
+}
+
+.MetaisAlca {
+
+    color: #f1b200;
+}
